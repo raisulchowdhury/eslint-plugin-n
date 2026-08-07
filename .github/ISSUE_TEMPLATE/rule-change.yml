@@ -1,0 +1,48 @@
+name: Rule change
+description: Suggest a change to an existing rule
+title: "Change Request: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: eslint-plugin-n version
+      placeholder: v18.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: rule
+    attributes:
+      label: What rule do you want to change?
+      placeholder: n/rule-name
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem do you want to solve?
+      description: Describe the current behavior and why it should change.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: What do you think is the correct solution?
+      description: Describe the behavior you would like the rule to have.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: participation
+    attributes:
+      label: Participation
+      options:
+        - label: I am willing to submit a pull request for this change.
+
+  - type: textarea
+    id: additional-comments
+    attributes:
+      label: Additional comments
+      placeholder: Anything else that would help explain the proposal.
